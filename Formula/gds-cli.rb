@@ -3,8 +3,8 @@ class GdsCli < Formula
   homepage "https://github.com/alphagov/gds-cli"
   url "git@github.com:alphagov/gds-cli.git",
       using:    :git,
-      tag:      "v5.198.0",
-      revision: "c34551ecb94afb611c07a960c08d9729c88e5c0e"
+      tag:      "v5.199.0",
+      revision: "984bb4d648ba4161a83baa600a14f5b70df35bfb"
   head "git@github.com:alphagov/gds-cli.git",
       using:  :git,
       branch: "main"
